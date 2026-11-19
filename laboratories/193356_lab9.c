@@ -1,23 +1,38 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-//-=-=--=-=--=-=--=-=-ESTRUTURAS E FUNÇÕES PARA A PILHA-=-=--=-=--=-=--=-=-
-
-//Declaração do nó da arvore para ser usado na pilha e fila
+//-=-=--=-=--=-=--=-=-ESTRUTURAS DE DADOS-=-=--=-=--=-=--=-=-
+//Declaração do nó da arvore 
 typedef struct arv{
     int info;
     struct arv* esq;
     struct arv* dir;
 }Arv;
 
+//Declaração do nó de Pilha
 typedef struct no{
     Arv* info;
     struct no* prox;
 }NoPilha;
 
+//Declaração da pilha
 typedef struct pilha{
     NoPilha* prim;
 }Pilha;
+
+//Declaração do nó de Fila
+typedef struct nofila{
+    Arv* info;
+    struct nofila* prox;
+}NoFila;
+
+//Declaração de uma Fila
+typedef struct fila{
+    NoFila* inicio;
+    NoFila* fim;
+}Fila; 
+
+//-=-=--=-=--=-=--=-=-FUNÇÕES PARA A PILHA-=-=--=-=--=-=--=-=-
 
 Pilha* criar_pilha(){
     Pilha* p = malloc(sizeof(Pilha));
@@ -62,16 +77,7 @@ void liberar_pilha(Pilha* p){
     free(p);
 } 
 
-//-=-=--=-=--=-=--=-=-ESTRUTURAS E FUNÇÕES PARA A FILA-=-=--=-=--=-=--=-=-
-typedef struct nofila{
-    Arv* info;
-    struct nofila* prox;
-}NoFila;
-
-typedef struct fila{
-    NoFila* inicio;
-    NoFila* fim;
-}Fila; 
+//-=-=--=-=--=-=--=-=-FUNÇÕES PARA A FILA-=-=--=-=--=-=--=-=-
 
 Fila* criar_fila(){
     Fila* f = malloc(sizeof(Fila));
@@ -287,7 +293,6 @@ int main(){
     printf("\n");
     //Imprime em se existe ou não o elemento buscado
     printf("%d", buscar(arvore, v));
-    printf("\n");
 
     //Liberar estruturas 
     liberar_arv(arvore); 
