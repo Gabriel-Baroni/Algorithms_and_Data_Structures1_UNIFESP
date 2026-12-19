@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="Language C" />
   <img src="https://img.shields.io/badge/UNIFESP-Academic-1B5E20?style=flat-square&logo=graduation-cap&logoColor=white" alt="UNIFESP" />
-  <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square&logo=github&logoColor=white" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square&logo=github&logoColor=white" alt="Status" />
 </p>
 
 ---
